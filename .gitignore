@@ -1,0 +1,22 @@
+# Java
+target/
+*.class
+*.jar
+*.war
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Build
+dist/
+build/
+
+# Zip
+*.zip
